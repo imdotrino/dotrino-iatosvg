@@ -14,6 +14,12 @@ no la parte PDF de compatibilidad. La misma librería corre en Node (≥ 22) y e
 cd web && npm install && npm run dev     # la PWA en http://localhost:3310
 ```
 
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```bash
 npx @dotrino/iatosvg "Arte.ai"                  # escribe Arte.svg al lado
 iatosvg a.ai b.ai -o salida/           # varios, a un directorio
